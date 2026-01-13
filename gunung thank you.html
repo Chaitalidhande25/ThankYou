@@ -4,15 +4,17 @@
 <meta charset="UTF-8">
 <title>Thank You - Gunung Capital</title>
 
+<meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+
 <style>
   body {
     margin: 0;
     padding: 0;
-    font-family: "Segoe UI", Arial, sans-serif;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
     background-color: #f4f6f9;
   }
 
-  .container {
+  .page-wrapper {
     max-width: 900px;
     margin: 80px auto;
     background: #ffffff;
@@ -21,60 +23,81 @@
     text-align: center;
   }
 
-  .logo img {
-    max-height: 80px;
+  .logo-container {
     margin-bottom: 30px;
+  }
+
+  .logo-container img {
+    max-height: 90px;
+    width: auto;
   }
 
   h1 {
     color: #2b3f8d;
     font-size: 36px;
+    font-weight: 600;
     margin-bottom: 20px;
   }
 
   p {
     font-size: 18px;
-    color: #333;
+    color: #333333;
+    line-height: 1.6;
+    margin-bottom: 30px;
   }
 
   .info-box {
-    margin: 40px auto;
-    padding: 20px;
-    background: #f6f7fb;
+    background-color: #f6f7fb;
     border-radius: 6px;
+    padding: 20px;
     font-size: 16px;
+    color: #000;
+    margin-bottom: 40px;
   }
 
-  .btn {
+  .home-btn {
     display: inline-block;
-    margin-top: 30px;
-    padding: 14px 28px;
-    background: #2b3f8d;
-    color: #fff;
+    padding: 14px 30px;
+    background-color: #2b3f8d;
+    color: #ffffff;
     font-size: 18px;
+    font-weight: 600;
     text-decoration: none;
     border-radius: 8px;
+  }
+
+  .home-btn:hover {
+    background-color: #223370;
   }
 </style>
 </head>
 
 <body>
 
-<div class="container">
-  <div class="logo">
-    <img src="https://va1767334714252.my.salesforce.com/sfc/dist/version/download/?oid=00DKj00000pTxrb&ids=068Kj00000bTIUrIAO&operationContext=DELIVERY">
+<div class="page-wrapper">
+
+  <!-- LOGO -->
+  <div class="logo-container">
+    <img src="https://va1767334714252.my.salesforce.com/sfc/dist/version/download/?oid=00DKj00000pTxrb&ids=068Kj00000bTIUrIAO&d=/a/Kj000003695F/oVBwXJh1a7xHAyR3INa6BqQlzK5F.hvhdad9swa8Jy0&operationContext=DELIVERY&viewId=05HKj000000sJ4oMAE&dpt="
+         alt="Gunung Capital Logo">
   </div>
 
+  <!-- MESSAGE -->
   <h1>Thank You!</h1>
 
-  <p>Your support request has been successfully submitted.  
-     Our Gunung Capital support team will contact you shortly.</p>
+  <p>
+    Your support request has been successfully submitted.
+    <br>
+    Our <strong>Gunung Capital</strong> support team will contact you shortly.
+  </p>
 
   <div class="info-box">
     📧 Please check your email for updates on your case.
   </div>
 
-  <a href="/" class="btn">Return to Homepage</a>
+  <!-- BUTTON -->
+  <a href="/" class="home-btn">Return to Homepage</a>
+
 </div>
 
 </body>
